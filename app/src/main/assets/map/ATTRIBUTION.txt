@@ -1,0 +1,2 @@
+Картографические данные © участники OpenStreetMap (https://www.openstreetmap.org/copyright), лицензия ODbL 1.0.
+Исходные векторные тайлы собраны tilemaker по схеме OpenMapTiles. Растровые тайлы созданы локально из исходных векторных данных. Исходная база тайлов и скрипты подготовки доступны в map-data/source/tiles и map-data.
